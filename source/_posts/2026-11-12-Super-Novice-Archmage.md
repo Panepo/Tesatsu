@@ -26,4 +26,4 @@ date: 2026-11-12 22:55:17
 
 實際戰鬥 log 如下:
 
-<center>{% asset_img 1.png 400 novice-archmage-log %}</center>
+<center>{% asset_img 1.png 800 novice-archmage-log %}</center>
