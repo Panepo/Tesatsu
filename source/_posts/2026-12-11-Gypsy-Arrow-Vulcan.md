@@ -21,3 +21,9 @@ date: 2026-12-11 10:11:21
 不過在 RO-idle 卻意外打出如此戰果, 特此紀念:
 
 <center>{% asset_img 1.png 800 Gypsy-Arrow-Vulcan-log %}</center>
+
+<center>{% asset_img 2.png 800 Gypsy-Arrow-Vulcan-log %}</center>
+
+<center>{% asset_img 3.png 800 Gypsy-Arrow-Vulcan-log %}</center>
+
+<center>{% asset_img 4.png 800 Gypsy-Arrow-Vulcan-log %}</center>
